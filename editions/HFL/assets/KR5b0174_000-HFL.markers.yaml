@@ -100,6 +100,7 @@ markers:
       ', id: KR5b0174_HFL_000-bkkkrnewl22}
   - {type: line-break, offset: 247, content: '', id: KR5b0174_HFL_000-002a01}
   - {type: punctuation, offset: 247, content: (, id: KR5b0174_HFL_000-bkkpn1}
+  - {type: voice, offset: 247, length: 1, name: note, id: n1}
   - {type: punctuation, offset: 248, content: ), id: KR5b0174_HFL_000-bkkpn2}
   - {type: 'kr:newline', offset: 264, content: '
 
@@ -163,6 +164,7 @@ markers:
       ', id: KR5b0174_HFL_000-bkkkrnewl37}
   - {type: line-break, offset: 440, content: '', id: KR5b0174_HFL_000-002b05}
   - {type: punctuation, offset: 440, content: (, id: KR5b0174_HFL_000-bkkpn3}
+  - {type: voice, offset: 440, length: 1, name: note, id: n2}
   - {type: punctuation, offset: 441, content: ), id: KR5b0174_HFL_000-bkkpn4}
   - {type: 'kr:newline', offset: 457, content: '
 
@@ -238,6 +240,7 @@ markers:
       ', id: KR5b0174_HFL_000-bkkkrnewl55}
   - {type: line-break, offset: 664, content: '', id: KR5b0174_HFL_000-003b01}
   - {type: punctuation, offset: 664, content: (, id: KR5b0174_HFL_000-bkkpn5}
+  - {type: voice, offset: 664, length: 1, name: note, id: n3}
   - {type: punctuation, offset: 665, content: ), id: KR5b0174_HFL_000-bkkpn6}
   - {type: 'kr:newline', offset: 681, content: '
 
@@ -301,6 +304,7 @@ markers:
       ', id: KR5b0174_HFL_000-bkkkrnewl70}
   - {type: line-break, offset: 872, content: '', id: KR5b0174_HFL_000-004a05}
   - {type: punctuation, offset: 872, content: (, id: KR5b0174_HFL_000-bkkpn7}
+  - {type: voice, offset: 872, length: 1, name: note, id: n4}
   - {type: punctuation, offset: 873, content: ), id: KR5b0174_HFL_000-bkkpn8}
   - {type: 'kr:newline', offset: 889, content: '
 
@@ -368,6 +372,7 @@ markers:
       ', id: KR5b0174_HFL_000-bkkkrnewl86}
   - {type: line-break, offset: 1075, content: '', id: KR5b0174_HFL_000-004b10}
   - {type: punctuation, offset: 1075, content: (, id: KR5b0174_HFL_000-bkkpn9}
+  - {type: voice, offset: 1075, length: 1, name: note, id: n5}
   - {type: punctuation, offset: 1076, content: ), id: KR5b0174_HFL_000-bkkpn10}
   - {type: 'kr:newline', offset: 1092, content: '
 
@@ -439,6 +444,7 @@ markers:
       ', id: KR5b0174_HFL_000-bkkkrnewl103}
   - {type: line-break, offset: 1284, content: '', id: KR5b0174_HFL_000-005b05}
   - {type: punctuation, offset: 1284, content: (, id: KR5b0174_HFL_000-bkkpn11}
+  - {type: voice, offset: 1284, length: 1, name: note, id: n6}
   - {type: punctuation, offset: 1285, content: ), id: KR5b0174_HFL_000-bkkpn12}
   - {type: 'kr:newline', offset: 1301, content: '
 
@@ -502,6 +508,7 @@ markers:
       ', id: KR5b0174_HFL_000-bkkkrnewl118}
   - {type: line-break, offset: 1479, content: '', id: KR5b0174_HFL_000-006a09}
   - {type: punctuation, offset: 1479, content: (, id: KR5b0174_HFL_000-bkkpn13}
+  - {type: voice, offset: 1479, length: 1, name: note, id: n7}
   - {type: punctuation, offset: 1480, content: ), id: KR5b0174_HFL_000-bkkpn14}
   - {type: 'kr:newline', offset: 1496, content: '
 
@@ -569,6 +576,7 @@ markers:
       ', id: KR5b0174_HFL_000-bkkkrnewl134}
   - {type: line-break, offset: 1672, content: '', id: KR5b0174_HFL_000-007a03}
   - {type: punctuation, offset: 1672, content: (, id: KR5b0174_HFL_000-bkkpn15}
+  - {type: voice, offset: 1672, length: 1, name: note, id: n8}
   - {type: punctuation, offset: 1673, content: ), id: KR5b0174_HFL_000-bkkpn16}
   - {type: 'kr:newline', offset: 1689, content: '
 
@@ -628,6 +636,7 @@ markers:
       ', id: KR5b0174_HFL_000-bkkkrnewl148}
   - {type: line-break, offset: 1857, content: '', id: KR5b0174_HFL_000-007b06}
   - {type: punctuation, offset: 1857, content: (, id: KR5b0174_HFL_000-bkkpn17}
+  - {type: voice, offset: 1857, length: 1, name: note, id: n9}
   - {type: punctuation, offset: 1858, content: ), id: KR5b0174_HFL_000-bkkpn18}
   - {type: 'kr:newline', offset: 1874, content: '
 
@@ -810,4 +819,4 @@ markers:
 
       ', id: KR5b0174_HFL_000-bkkkrnewl197}
   back: []
-hash: sha256:e74069ff5af59866cc7c73548db13b0206595f70d2c3e18c94ff0207ec8a7cd2
+hash: sha256:76437542a0620644c8a57597724ee4146e427059f661ff3e5e987f54fab2c764
